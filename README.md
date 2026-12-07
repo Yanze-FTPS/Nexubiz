@@ -22,25 +22,7 @@ Módulos y funcionalidades
 - Ventas y pedidos: gestión y consulta de las operaciones de venta.
 - Reportes: generación de informes administrativos sobre usuarios, emprendimientos, ventas y productos.
 Tecnologías
-El proyecto se desarrolla con tecnologías web. Entre las herramientas utilizadas se encuentran:
-- HTML
-- CSS
-- JavaScript
-- PHP
-- MySQL
-- XAMPP como entorno de desarrollo local
-Base de datos
-NEXUBIZ utiliza MySQL para almacenar la información del sistema, incluyendo usuarios, roles, personas, emprendimientos, clientes, productos, inventario, ventas y sus respectivos detalles.
-Entorno de ejecución
-Para ejecutar el proyecto localmente:
-1. Instalar y abrir XAMPP.
-2. Iniciar los servicios Apache y MySQL.
-3. Colocar la carpeta del proyecto dentro de htdocs.
-4. Importar la base de datos nexubiz desde phpMyAdmin.
-5. Revisar la configuración de conexión en CONFIG/conexion.php.
-6. Abrir el proyecto desde el navegador mediante http://localhost/NEXUBIZ/ (ajustar la ruta si la carpeta tiene otro nombre).
-Estado del proyecto
-Proyecto académico en desarrollo. Las funcionalidades y módulos pueden actualizarse durante su construcción.
+
 Autoría
 Proyecto desarrollado como parte del proceso formativo de programación de software del SENA.
 NEXUBIZ – Plataforma de gestión y ventas para emprendimientos locales.
